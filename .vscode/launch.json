@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C/C++: gcc.exe build and debug active file",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": true,        // ← 关键：弹出独立终端以便 scanf 输入
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",    // 如果 gdb 不在系统 PATH，需要写绝对路径
+            "preLaunchTask": "C/C++: gcc.exe 生成活动文件"
+        }
+    ]
+}
